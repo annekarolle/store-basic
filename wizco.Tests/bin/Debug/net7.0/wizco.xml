@@ -1,0 +1,171 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>wizco</name>
+    </assembly>
+    <members>
+        <member name="M:StoreWiz.Interface.IClienteRepository.ValidatedCredential(System.String,System.String)">
+            <summary>
+            Retorna o cliente encontrado com os parametros passados
+            </summary>
+            <param Email="Email"></param>
+            <param password="password"></param>
+            <returns></returns>
+        </member>
+        <member name="M:StoreWiz.Interface.IClienteRepository.IsEmailAlreadyRegistered(System.String)">
+            <summary>
+            Retornar um boleano se o email já esta registrado no banco
+            </summary>
+            <param name="email"></param>
+            <returns></returns>
+        </member>
+        <member name="M:StoreWiz.Interface.IClienteRepository.GetClienteByEmail(System.String)">
+            <summary>
+            Retorna um cliente com o email informado
+            </summary>
+            <param name="email"></param>
+            <returns></returns>
+        </member>
+        <member name="M:StoreWiz.Interface.IPedidoRepository.GetByStatus(StoreWiz.Enums.PedidoStatus,System.Int32,System.Int32)">
+            <summary>
+            Retorna os pedidos com o status informado, paginados.
+            </summary>
+        </member>
+        <member name="M:StoreWiz.Interface.IPedidoRepository.GetByIdWithItens(System.Int32)">
+            <summary>
+            Retorna o pedido com a lista de itens (e produtos) carregada.
+            </summary>
+        </member>
+        <member name="M:StoreWiz.Interface.IRepository`1.GetAll">
+            <summary>
+            Retorna uma lista da entidade selecionada
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:StoreWiz.Interface.IRepository`1.GetById(System.Int32)">
+            <summary>
+            Obtem a entidade selecionada pelo Id
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:StoreWiz.Interface.IRepository`1.Save(`0)">
+            <summary>
+            Cria uma instancia da entidade selecionada
+            </summary>
+            <param name="entity"></param>
+        </member>
+        <member name="M:StoreWiz.Interface.IRepository`1.Put(`0)">
+            <summary>
+            Altera uma propriedade da instância da entidade selecionada
+            </summary>
+            <param name="entity"></param>        
+        </member>
+        <member name="M:StoreWiz.Interface.IRepository`1.Delete(System.Int32)">
+            <summary>
+            Deleta a instancia da entidade selecionada pelo Id
+            </summary>
+            <param name="id"></param>
+        </member>
+        <member name="M:StoreWiz.Repository.EFClienteRepository.ValidatedCredential(System.String,System.String)">
+            <summary>
+            Faz a verificação das credenciais passadas e retorna o cliente.
+            </summary>
+            <param name="email"></param>
+            <param name="password"></param>
+            <returns></returns>
+        </member>
+        <member name="M:StoreWiz.Repository.EFClienteRepository.IsEmailAlreadyRegistered(System.String)">
+            <summary>
+            Faz a verificação se o email já esta registrado
+            </summary>
+            <param name="email"></param>
+            <returns></returns>
+        </member>
+        <member name="M:StoreWiz.Repository.EFClienteRepository.GetClienteByEmail(System.String)">
+            <summary>
+            Faz a verificação se o email já esta registrado
+            </summary>
+            <param name="email"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ClienteController.SaveCliente(StoreWiz.DTO.SaveClienteDTO)">
+            <summary>
+            Cria um novo cliente.
+            </summary>
+            <param name="clienteDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ClienteController.GetAllCliente">
+            <summary>
+            Obtém todos os clientes, o método necessita de autenticação e permissão de Administrador
+            </summary>
+            <returns></returns>
+            <response code="200"> Retonar Sucesso</response>
+            <response code="401"> Não Autenticado</response>
+            <response code="403"> Ñão Autorizado</response>
+        </member>
+        <member name="M:ClienteController.GetClienteById(System.Int32)">
+            <summary>
+             Obtém todos os clientes, o método necessita de autenticação e permissão de Administrador
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+            <response code="200"> Retonar Sucesso</response>
+            <response code="401"> Não Autenticado</response>
+            <response code="403"> Ñão Autorizado</response>
+            <response code="404"> Cliente não encontrado</response>
+        </member>
+        <member name="M:ClienteController.ChangeClienteEmail(System.String)">
+            <summary>
+            Modifica email do cliente, método necessita de autenticação.
+            </summary>
+            <param name="id"></param>
+            <response code="200"> Retonar Sucesso</response>
+            <response code="401"> Não Autenticado</response>
+            <response code="404"> Cliente não encontrado</response>
+        </member>
+        <member name="M:ClienteController.ChangePassword(System.String)">
+            <summary>
+            Modifica a senha do cliente, método necessita de autenticação.
+            </summary>
+            <param name="id"></param>
+            <response code="200"> Retonar Sucesso</response>
+            <response code="401"> Não Autenticado</response>
+            <response code="404"> Cliente não encontrado</response>
+        </member>
+        <member name="M:ClienteController.DeleteCliente(System.Int32)">
+            <summary>
+            Deleta cliente, o método necessita de permissão de Administrador.
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+            <response code="200"> Retonar Sucesso</response>
+            <response code="401"> Não Autenticado</response>
+            <response code="403"> Ñão Autorizado</response>
+            <response code="404"> Cliente não encontrado</response>
+        </member>
+        <member name="M:ClienteController.DesactiveCliente">
+            <summary>
+            Desativa cliente, o método necessita de autenticação.
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+            <response code="200"> Retonar Sucesso</response>
+            <response code="401"> Não Autenticado</response>
+            <response code="404"> Cliente não encontrado</response>
+        </member>
+        <member name="T:UserTemplate.Migrations.InitialCreate">
+            <inheritdoc />
+        </member>
+        <member name="M:UserTemplate.Migrations.InitialCreate.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:UserTemplate.Migrations.InitialCreate.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:UserTemplate.Migrations.InitialCreate.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

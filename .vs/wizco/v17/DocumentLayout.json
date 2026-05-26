@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\annek\\OneDrive\\Documentos\\teste\\template.net-user-project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E28DC4D-0461-42B7-8085-337F6599BBB6}|wizco.Tests\\wizco.Tests.csproj|c:\\users\\annek\\onedrive\\documentos\\teste\\template.net-user-project\\wizco.tests\\mocks\\produtorepositorymock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E28DC4D-0461-42B7-8085-337F6599BBB6}|wizco.Tests\\wizco.Tests.csproj|solutionrelative:wizco.tests\\mocks\\produtorepositorymock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E28DC4D-0461-42B7-8085-337F6599BBB6}|wizco.Tests\\wizco.Tests.csproj|c:\\users\\annek\\onedrive\\documentos\\teste\\template.net-user-project\\wizco.tests\\mocks\\produtomock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E28DC4D-0461-42B7-8085-337F6599BBB6}|wizco.Tests\\wizco.Tests.csproj|solutionrelative:wizco.tests\\mocks\\produtomock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E28DC4D-0461-42B7-8085-337F6599BBB6}|wizco.Tests\\wizco.Tests.csproj|c:\\users\\annek\\onedrive\\documentos\\teste\\template.net-user-project\\wizco.tests\\mocks\\pedidomock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E28DC4D-0461-42B7-8085-337F6599BBB6}|wizco.Tests\\wizco.Tests.csproj|solutionrelative:wizco.tests\\mocks\\pedidomock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E28DC4D-0461-42B7-8085-337F6599BBB6}|wizco.Tests\\wizco.Tests.csproj|c:\\users\\annek\\onedrive\\documentos\\teste\\template.net-user-project\\wizco.tests\\entity\\clientetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E28DC4D-0461-42B7-8085-337F6599BBB6}|wizco.Tests\\wizco.Tests.csproj|solutionrelative:wizco.tests\\entity\\clientetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E28DC4D-0461-42B7-8085-337F6599BBB6}|wizco.Tests\\wizco.Tests.csproj|c:\\users\\annek\\onedrive\\documentos\\teste\\template.net-user-project\\wizco.tests\\controllers\\clientecontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E28DC4D-0461-42B7-8085-337F6599BBB6}|wizco.Tests\\wizco.Tests.csproj|solutionrelative:wizco.tests\\controllers\\clientecontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22C27293-DBB4-40C3-B54D-497B1A453AD0}|wizco.csproj|c:\\users\\annek\\onedrive\\documentos\\teste\\template.net-user-project\\migrations\\20260526110828_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22C27293-DBB4-40C3-B54D-497B1A453AD0}|wizco.csproj|solutionrelative:migrations\\20260526110828_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1341042817:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutoRepositoryMock.cs",
+              "DocumentMoniker": "C:\\Users\\annek\\OneDrive\\Documentos\\teste\\template.net-user-project\\wizco.Tests\\Mocks\\ProdutoRepositoryMock.cs",
+              "RelativeDocumentMoniker": "wizco.Tests\\Mocks\\ProdutoRepositoryMock.cs",
+              "ToolTip": "C:\\Users\\annek\\OneDrive\\Documentos\\teste\\template.net-user-project\\wizco.Tests\\Mocks\\ProdutoRepositoryMock.cs",
+              "RelativeToolTip": "wizco.Tests\\Mocks\\ProdutoRepositoryMock.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T11:36:33.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PedidoMock.cs",
+              "DocumentMoniker": "C:\\Users\\annek\\OneDrive\\Documentos\\teste\\template.net-user-project\\wizco.Tests\\Mocks\\PedidoMock.cs",
+              "RelativeDocumentMoniker": "wizco.Tests\\Mocks\\PedidoMock.cs",
+              "ToolTip": "C:\\Users\\annek\\OneDrive\\Documentos\\teste\\template.net-user-project\\wizco.Tests\\Mocks\\PedidoMock.cs",
+              "RelativeToolTip": "wizco.Tests\\Mocks\\PedidoMock.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T11:36:12.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProdutoMock.cs",
+              "DocumentMoniker": "C:\\Users\\annek\\OneDrive\\Documentos\\teste\\template.net-user-project\\wizco.Tests\\Mocks\\ProdutoMock.cs",
+              "RelativeDocumentMoniker": "wizco.Tests\\Mocks\\ProdutoMock.cs",
+              "ToolTip": "C:\\Users\\annek\\OneDrive\\Documentos\\teste\\template.net-user-project\\wizco.Tests\\Mocks\\ProdutoMock.cs",
+              "RelativeToolTip": "wizco.Tests\\Mocks\\ProdutoMock.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T11:36:08.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClienteTests.cs",
+              "DocumentMoniker": "C:\\Users\\annek\\OneDrive\\Documentos\\teste\\template.net-user-project\\wizco.Tests\\Entity\\ClienteTests.cs",
+              "RelativeDocumentMoniker": "wizco.Tests\\Entity\\ClienteTests.cs",
+              "ToolTip": "C:\\Users\\annek\\OneDrive\\Documentos\\teste\\template.net-user-project\\wizco.Tests\\Entity\\ClienteTests.cs",
+              "RelativeToolTip": "wizco.Tests\\Entity\\ClienteTests.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T11:35:14.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClienteControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\annek\\OneDrive\\Documentos\\teste\\template.net-user-project\\wizco.Tests\\Controllers\\ClienteControllerTests.cs",
+              "RelativeDocumentMoniker": "wizco.Tests\\Controllers\\ClienteControllerTests.cs",
+              "ToolTip": "C:\\Users\\annek\\OneDrive\\Documentos\\teste\\template.net-user-project\\wizco.Tests\\Controllers\\ClienteControllerTests.cs",
+              "RelativeToolTip": "wizco.Tests\\Controllers\\ClienteControllerTests.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T11:35:10.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260526110828_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\annek\\OneDrive\\Documentos\\teste\\template.net-user-project\\Migrations\\20260526110828_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260526110828_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\annek\\OneDrive\\Documentos\\teste\\template.net-user-project\\Migrations\\20260526110828_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260526110828_InitialCreate.cs",
+              "ViewState": "AQIAAJEAAAAAAAAAAAAAABoAAABbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T11:31:02.327Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

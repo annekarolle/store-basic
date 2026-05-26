@@ -1,0 +1,7 @@
+C:\Users\annek\OneDrive\Documentos\teste\template.net-user-project\obj\Debug\net7.0\wiz-co.csproj.AssemblyReference.cache
+C:\Users\annek\OneDrive\Documentos\teste\template.net-user-project\obj\Debug\net7.0\wiz-co.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\annek\OneDrive\Documentos\teste\template.net-user-project\obj\Debug\net7.0\wiz-co.AssemblyInfoInputs.cache
+C:\Users\annek\OneDrive\Documentos\teste\template.net-user-project\obj\Debug\net7.0\wiz-co.AssemblyInfo.cs
+C:\Users\annek\OneDrive\Documentos\teste\template.net-user-project\obj\Debug\net7.0\wiz-co.csproj.CoreCompileInputs.cache
+C:\Users\annek\OneDrive\Documentos\teste\template.net-user-project\obj\Debug\net7.0\wiz-co.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\annek\OneDrive\Documentos\teste\template.net-user-project\obj\Debug\net7.0\wiz-co.MvcApplicationPartsAssemblyInfo.cache
